@@ -1,0 +1,20 @@
+{
+  "name": "agent-skills",
+  "displayName": "Addy's Agent Skills",
+  "version": "0.6.19",
+  "description": "Production-grade engineering skills for AI coding agents covering the full software development lifecycle from spec to ship.",
+  "author": {
+    "name": "Addy Osmani",
+    "url": "https://github.com/addyosmani"
+  },
+  "homepage": "https://skills.addy.ie",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/addyosmani/agent-skills.git"
+  },
+  "suggestedPrompts": [
+    "Use spec-driven-development to write a spec for this feature",
+    "Use code-review-and-quality to review my current changes",
+    "Use security-and-hardening to audit this codebase for OWASP issues"
+  ]
+}

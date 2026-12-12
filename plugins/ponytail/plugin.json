@@ -1,0 +1,21 @@
+{
+  "name": "ponytail",
+  "displayName": "Ponytail",
+  "version": "5.4.0",
+  "description": "Lazy senior dev mode: write the smallest complete change, review diffs and whole repos for bugs, security, and bloat, and track technical debt.",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DietrichGebert/ponytail.git"
+  },
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use /ponytail-review to review my uncommitted changes",
+    "Use /ponytail-audit to audit this repository and rank the most important issues",
+    "Enable /ponytail mode and simplify this implementation"
+  ]
+}

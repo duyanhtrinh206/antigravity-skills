@@ -1,0 +1,22 @@
+{
+  "name": "superpowers",
+  "displayName": "Superpowers",
+  "version": "7.1.0",
+  "description": "Disciplined software development methodology for coding agents: brainstorming, planning, git worktrees, subagent-driven development, TDD, and systematic debugging.",
+  "logo": "assets/antigravity-logo.png",
+  "author": {
+    "name": "Jesse Vincent",
+    "url": "https://github.com/obra"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/obra/superpowers.git"
+  },
+  "suggestedPrompts": [
+    "I've got an idea for something I'd like to build",
+    "Let's figure out why this broke using systematic-debugging",
+    "Help me plan and implement this feature with subagent-driven-development"
+  ],
+  "disabled": true
+}
